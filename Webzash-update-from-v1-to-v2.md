@@ -16,5 +16,4 @@ https://github.com/prashants/webzash/blob/master/Config/Migrate/Migrate.v4.to.v5
 
 Step 6 : Once the account database update is completed, you can activate the account and check whether everything works.
 
-If you face any problems with the update, open a bug report below
-https://github.com/prashants/webzash/issues
+If you face any problems with the update, open a bug report at https://github.com/prashants/webzash/issues
