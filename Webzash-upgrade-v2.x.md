@@ -8,6 +8,6 @@ Step 2. Delete the previous Webzash setup.
 
 Step 3. Download and extract the latest release.
 
-Step 4. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup from step 1.
+Step 4. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken in step 1
 
 You are done !
