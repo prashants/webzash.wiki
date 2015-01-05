@@ -6,7 +6,7 @@ Step 1. This is the most important step. Make a copy of the app/Plugin/Webzash/D
 
 Step 2. Delete the app/Plugin/Webzash folder.
 
-Step 3. Download the Webzash.zip setup into the app/Plugin folder and extract it inside the same app/Plugin folder. Rename the extracted folder to "Webzash" ("W" is in capital).
+Step 3. Download the setup (latest : https://github.com/prashants/webzash/archive/master.zip) into the app/Plugin folder and extract it inside the same app/Plugin folder. Rename the extracted folder to "Webzash" ("W" is in capital).
 
 Step 4. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken in step 1
 
