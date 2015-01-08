@@ -4,8 +4,8 @@ Steps to enable third party login support (Eg : Joomla)
 
 1. Edit app/Plugin/Webzash/Config/config.php set the following values 
 
-    Configure::write('Webzash.ThirdPartyLogin', TRUE);
-    Configure::write('Webzash.ThirdPartyLoginSystem', 'Joomla');
+  Configure::write('Webzash.ThirdPartyLogin', TRUE);
+  Configure::write('Webzash.ThirdPartyLoginSystem', 'Joomla');
 
 2. Edit app/Plugin/Webzash/Lib/JoomlaAuth.php and setup the following joomla database details from line no 28 to 38
 
