@@ -20,3 +20,5 @@ Step 2. Edit app/Plugin/Webzash/Lib/JoomlaAuth.php and setup the following jooml
   define("JOOMLA_LOGOUT_URL", "");
 
 Thats it.
+
+This was funded by @mbsarino
