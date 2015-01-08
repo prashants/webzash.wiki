@@ -1,4 +1,4 @@
-Webzash supports authenticating against other third part systems.
+Webzash supports authenticating against other third party systems.
 
 Steps to enable third party login support (Eg : Joomla)
 
