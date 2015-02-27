@@ -8,7 +8,7 @@ Features planned for Webzash v2.4 :
 * Language format
 * Income / Expense should have no opening balance
 * Update script (?)
-* Custom branding
+* Custom branding (DONE)
 
 Features planned for Webzash v2.5 :
 
