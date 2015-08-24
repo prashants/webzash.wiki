@@ -8,7 +8,7 @@ IMPORTANT : You need to have the latest v2.5 of webzash !
 
 **Step 1. Patching database.**
 
-Run the following SQL querry against the account database. If you have a prefix please change the table names accordingly.
+Run the following SQL querry against the account database. **If you have a prefix please change the table names accordingly.**
 
 https://github.com/prashants/webzash/blob/reference/PATCHES.txt
 
