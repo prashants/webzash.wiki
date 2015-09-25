@@ -4,7 +4,7 @@ https://github.com/prashants/webzash/tree/reference
 
 You need to patch the database and webzash setup for this.
 
-IMPORTANT : You need to have the latest v2.5 of webzash !
+IMPORTANT : You need to have the latest v2.6 of webzash !
 
 **Step 1. Patching database.**
 
