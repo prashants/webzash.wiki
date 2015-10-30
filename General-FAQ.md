@@ -1,0 +1,19 @@
+### Q1. How to use a custom currency format option ?
+
+Step 1. Add a entry for your custom format in app/Plugin/Webzash/View/Helper/GenericHelper.php in the currency_format_options() function return array.
+
+Step 2. Add a function that returns the number in the exact format that you want in the end of the app/Plugin/Webzash/Config/currency.php file.
+
+Step 3. Add a case option for your custom format in app/Plugin/Webzash/Config/currency.php in the curreny_format() function switch statement. The case option name should match the one specified in the above Step 1 and the return function name should match the one specified in the above Step 2.
+
+### Q2. How to add account name and address in printed reports.
+
+You need to modify the files in app/Plugin/Webzash/View/Reports/print and use the following functions
+
+    <?php echo Configure::read('Account.name'); ?>
+    <?php echo Configure::read('Account.address'); ?>
+    <?php echo Configure::read('Account.email'); ?>
+
+
+
+
