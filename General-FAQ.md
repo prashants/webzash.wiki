@@ -16,6 +16,16 @@ You need to modify the files in app/Plugin/Webzash/View/Reports/print and use th
     <?php echo Configure::read('Account.address'); ?>
     <?php echo Configure::read('Account.email'); ?>
 
+### Q3. What to do if I loose my administrator password
+
+Open the app/Plugin/Webzash/Database/webzash.sqlite file in any SQLite GUI Manager eg : SQLite plugin for Firefox https://addons.mozilla.org/en-US/firefox/addon/sqlite-manager/ and set the "wzusers" table, "password" column and "email" column where username is "admin" or id = 1 to empty. Alternatively you can run the following SQL command
+
+UPDATE wzusers SET password = "" AND email = "" WHERE id = 1;
+
+In the file app/Plugin/Webzash/Config/config.php uncomment the following line and reload the login page. Once done comment out the same line.
+
+    Configure::write('Webzash.ResetAdminPassword', 'YES PLEASE');
+
 
 
 
