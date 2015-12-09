@@ -16,7 +16,7 @@ You need to modify the files in app/Plugin/Webzash/View/Reports/print and use th
     <?php echo Configure::read('Account.address'); ?>
     <?php echo Configure::read('Account.email'); ?>
 
-### Q3. What to do if I loose my administrator password
+### Q3. What to do if I forget my administrator password
 
 In the file app/Plugin/Webzash/Config/config.php uncomment the following line and reload the login page. Once done comment out the same line.
 
