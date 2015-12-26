@@ -10,12 +10,19 @@
 
     $mkdir app/Plugin/Webzash/Locale/fra/LC_MESSAGES
 
-**Step 3:** Create a translation file from the default translation template inside the above folder (Step 2). This is done by copying app/Plugin/Webzash/Locale/webzash.pot to app/Plugin/Webzash/Locale/fra/LC_MESSAGES/webzash.po
+**Step 3:** Create a translation file from the translation template inside the above folder (Step 2). This is done by copying app/Plugin/Webzash/Locale/webzash.pot to app/Plugin/Webzash/Locale/fra/LC_MESSAGES/webzash.po
 
-**Note that the file extension for the above template is .pot and the file extension for the translation file is .po**
+_Note : File extension for the translation template is .pot and the file extension for the translation file is .po_
 
-   $cp app/Plugin/Webzash/Locale/webzash.pot app/Plugin/Webzash/Locale/fra/LC_MESSAGES/webzash.po
+    $cp app/Plugin/Webzash/Locale/webzash.pot app/Plugin/Webzash/Locale/fra/LC_MESSAGES/webzash.po
 
+**Step 4:** Edit the translation file app/Plugin/Webzash/Locale/fra/LC_MESSAGES/webzash.po and replace the msgstr for each msgid in the entire file.
+
+It works similar to [Gettext](http://en.wikipedia.org/wiki/Gettext) implementations. There are free tools such as [PoEdit](http://www.poedit.net/) available which make editing and updating your po files an easy task.
+
+That's it !
+
+---
 
 ##### Links
 
