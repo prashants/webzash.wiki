@@ -20,7 +20,7 @@ _Note : File extension for the translation template is .pot and the file extensi
 
 It works similar to [Gettext](http://en.wikipedia.org/wiki/Gettext) implementations. There are free tools such as [PoEdit](http://www.poedit.net/) available which make editing and updating your po files an easy task.
 
-**Step 5:** Enable translation in the application by uncommenting the line no. 83 or 84 in app/Plugin/Webzash/Controller/WebzashAppController.php and setting the correct language as per the folder name created in Step 1.
+**Step 5:** Enable translation in the application by uncommenting any of the line numbered 83 OR line numbered 84 in app/Plugin/Webzash/Controller/WebzashAppController.php and setting the correct language as per the folder name created in Step 1.
 
     // Configure::write('Config.language', 'fra');
 
