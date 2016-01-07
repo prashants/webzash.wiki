@@ -22,6 +22,8 @@ In the file app/Plugin/Webzash/Config/config.php uncomment the following line an
 
     Configure::write('Webzash.ResetAdminPassword', 'YES PLEASE');
 
+### Q4. How to add keyboard shortcuts
 
+Webzash has in-built support for [Mousetrap](https://craig.is/killing/mice) javascript library. You can add custom keyboard shortcuts by editing the "app/Plugin/Webzash/View/Elements/shortcuts.ctp" file.
 
 
