@@ -12,4 +12,4 @@ Solution : Apache re-write rules are not properly configured. Then make sure to 
 
 ##### Problem : The request has been black-holed Error: The requested address '/webzash/wzusers/login' was not found on this server."
 
-Solution : You will get this error when the request gets timed out. Most probably the sessions are not properly configured on the server or the system time is incorrect.
+Solution : You will get this error when the request gets timed out. Try refreshing the page again. If it doesn't solve the issue then most probably the sessions are not properly configured on the server or the system time is incorrect.
