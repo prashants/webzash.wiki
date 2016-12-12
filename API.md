@@ -18,3 +18,5 @@ I cannot say with confidence that I've done the best job, but JWTs are working f
 composer require firebase/php-jwt
 
 https://github.com/t73biz/cakephp2-jwt-auth
+
+https://github.com/namshi/jose
