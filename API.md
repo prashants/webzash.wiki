@@ -1,0 +1,18 @@
+https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
+
+I'd recommend against using this library for now, clearly whoever's in charge is not interested. There's a valuable pull request that has some documentation if you're bent on using this library. The request is being completely ignored by the owner of this project. :}
+
+Also, it does not install the latest update to firebase's JWT.php when composing. This version includes an exploit involving empty keys.
+
+To get it working for myself, I did the following:
+
+    installed JWT.php with: composer require firebase/php-jwt
+    commented out the namespace as spacebiscuit said (THANK YOU!)
+    opened JWT.php and in decode, I turned all exceptions into die() because Cake was getting fussy
+
+And I followed this tutorial.
+https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
+
+I cannot say with confidence that I've done the best job, but JWTs are working for me without having to use a Cake plugin. My requirements are basic and may not mirror your company's needs.
+
+composer require firebase/php-jwt
