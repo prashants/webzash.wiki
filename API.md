@@ -16,3 +16,5 @@ https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
 I cannot say with confidence that I've done the best job, but JWTs are working for me without having to use a Cake plugin. My requirements are basic and may not mirror your company's needs.
 
 composer require firebase/php-jwt
+
+https://github.com/t73biz/cakephp2-jwt-auth
