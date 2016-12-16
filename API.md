@@ -6,6 +6,10 @@ ALTER TABLE "main"."wzusers" ADD COLUMN "authtoken_expiry" INTEGER NOT NULL DEFA
 
 ### General
 
+git push --all manzel
+
+https://127.0.0.1:8443/webzash/
+
 Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
 
 https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
