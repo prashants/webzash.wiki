@@ -10,6 +10,8 @@ git push --all manzel
 
 https://127.0.0.1:8443/webzash/
 
+Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
+
 ### Routes
 
 http://127.0.0.1:8080/webzash/
@@ -60,4 +62,3 @@ https://github.com/t73biz/cakephp2-jwt-auth
 
 https://github.com/namshi/jose
 
-Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
