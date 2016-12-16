@@ -21,8 +21,6 @@ Router::mapResources('ApiLedgers');
 
 Router::parseExtensions('json');
 
-Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
-
 ### Authorization headers
 
 1. custom header
@@ -37,7 +35,7 @@ Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-s
   </IfModule>
   $this->request->header('Authorization')
 
-### Notes
+### JWT
 
 https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
 
@@ -61,3 +59,5 @@ composer require firebase/php-jwt
 https://github.com/t73biz/cakephp2-jwt-auth
 
 https://github.com/namshi/jose
+
+Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
