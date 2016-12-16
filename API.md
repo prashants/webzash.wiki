@@ -1,9 +1,10 @@
-=== SQLite
+### SQLite
 
 ALTER TABLE "main"."wzusers" ADD COLUMN "authtoken" VARCHAR;
 
 ALTER TABLE "main"."wzusers" ADD COLUMN "authtoken_expiry" INTEGER NOT NULL DEFAULT 0;
 
+### General
 
 https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
 
