@@ -6,6 +6,8 @@ ALTER TABLE "main"."wzusers" ADD COLUMN "authtoken_expiry" INTEGER NOT NULL DEFA
 
 ### General
 
+Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
+
 https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
 
 I'd recommend against using this library for now, clearly whoever's in charge is not interested. There's a valuable pull request that has some documentation if you're bent on using this library. The request is being completely ignored by the owner of this project. :}
