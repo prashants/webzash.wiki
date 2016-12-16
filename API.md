@@ -12,6 +12,24 @@ https://127.0.0.1:8443/webzash/
 
 Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
 
+### Authorization headers
+
+1. custom header
+
+2. apache_request_headers();
+
+3.
+  <IfModule mod_rewrite.c>
+     SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+     RewriteEngine on
+     RewriteRule    ^$ app/webroot/    [L]
+     RewriteRule    (.*) app/webroot/$1 [L]
+  </IfModule>
+  $this->request->header('Authorization')
+
+
+### Notes
+
 https://www.sitepoint.com/php-authorization-jwt-json-web-tokens/
 
 I'd recommend against using this library for now, clearly whoever's in charge is not interested. There's a valuable pull request that has some documentation if you're bent on using this library. The request is being completely ignored by the owner of this project. :}
