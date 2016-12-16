@@ -1,4 +1,7 @@
+=== SQLite
+
 ALTER TABLE "main"."wzusers" ADD COLUMN "authtoken" VARCHAR;
+
 ALTER TABLE "main"."wzusers" ADD COLUMN "authtoken_expiry" INTEGER NOT NULL DEFAULT 0;
 
 
