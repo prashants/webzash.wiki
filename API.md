@@ -18,15 +18,13 @@ Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-s
 
 2. apache_request_headers();
 
-3.
-  <IfModule mod_rewrite.c>
+3. <IfModule mod_rewrite.c>
      SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
      RewriteEngine on
      RewriteRule    ^$ app/webroot/    [L]
      RewriteRule    (.*) app/webroot/$1 [L]
   </IfModule>
   $this->request->header('Authorization')
-
 
 ### Notes
 
