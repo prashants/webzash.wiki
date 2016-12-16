@@ -10,6 +10,17 @@ git push --all manzel
 
 https://127.0.0.1:8443/webzash/
 
+### Routes
+
+http://127.0.0.1:8080/webzash/
+https://127.0.0.1:8443/webzash/ApiLedgers/index.json
+
+routes.php
+
+Router::mapResources('ApiLedgers');
+
+Router::parseExtensions('json');
+
 Bitnami SSL : https://bitnami.com/forums/forums/redmine/topics/how-to-activate-ssl-security
 
 ### Authorization headers
