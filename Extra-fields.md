@@ -12,7 +12,7 @@ Run the following SQL querry against the account database. _**If you are using a
 
 https://github.com/prashants/webzash/blob/reference/PATCHES.txt
 
-**Step 2. Patching wezash.**
+**Step 2. Patching webzash.**
 
 a) Copy the app/Plugin/Webzash/Database/webzash.sqlite to some place safe.
 
