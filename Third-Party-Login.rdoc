@@ -21,6 +21,6 @@ Step 2. Edit app/Plugin/Webzash/Lib/JoomlaAuth.php and setup the following jooml
 
 Thats it.
 
-Laravel : https://github.com/prashants/webzash/issues/71
+Sample Auth Using Laravel : https://github.com/prashants/webzash/issues/71
 
 This was funded by {@mbsarino}[https://github.com/mbsarino]
