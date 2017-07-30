@@ -1,4 +1,4 @@
-##### These steps are for those who want to upgrade from Webzash version 2.0, 2.1, 2.2, 2.3 to 2.4, 2.5, 2.6 to 2.7. This is not applicable for those who want to upgrade from version 1.x. If you wish to upgrade from v1.x then checkout this guide https://github.com/prashants/webzash/wiki/Webzash-update-from-v1-to-v2
+##### These steps are for those who want to upgrade from Webzash version 2.0, 2.1, 2.2, 2.3 to 2.4, 2.5, 2.6 to 2.7. This is NOT applicable for those who want to upgrade from version 1.x. If you wish to upgrade from v1.x then checkout this guide https://github.com/prashants/webzash/wiki/Webzash-update-from-v1-to-v2
 
 ## Step to upgrade Webzash v2.x
 
