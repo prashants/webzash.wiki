@@ -14,7 +14,7 @@ Step 5. Download and extract the latest release.
 
 Step 6. Open Webzash in browser. It should open the installer page. Select the "Upgrade from 2.x" option.
 
-Step 7. Create a new MySQL database (_eg : "wz_setup"_) and enter the database details along with the **"webzash.sqlite"** as backed up in Step 2 above in the installer and click on "Upgrade".
+Step 7. Create a new MySQL database (_eg : "wz_setup"_) and in the installer enter the database details along with the **"webzash.sqlite"** file as backed up in Step 2 above and click on "Upgrade".
 
 Step 8. Replace the app/Config/core.php file.
 
