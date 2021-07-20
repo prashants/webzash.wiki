@@ -30,9 +30,7 @@ Step 5. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken
 
 Step 6. Replace the app/Config/core.php from backup taken in step 2.
 
-##### These steps are for those who want to update just the Webzash plugin
-
-## Step to upgrade Webzash v2.x plugin using git
+# Step to upgrade Webzash v2.x plugin using git
 
 Step 1. This is the most important step. Make a copy of the app/Plugin/Webzash/Database/webzash.sqlite file somewhere safe outside of the webzash directory.
 
