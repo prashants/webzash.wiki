@@ -16,7 +16,7 @@ Step 7. Create a new MySQL database eg : wz_setup and enter the database details
 
 You are done !
 
-# Step to upgrade from Webzash v2.x to Webzash v2.10
+# Steps to upgrade from Webzash v2.x to Webzash v2.10
 
 Step 1. This is the most important step. Make a copy of the app/Plugin/Webzash/Database/webzash.sqlite file somewhere safe outside of the webzash directory.
 
@@ -30,7 +30,7 @@ Step 5. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken
 
 Step 6. Replace the app/Config/core.php from backup taken in step 2.
 
-# Step to upgrade Webzash v2.x plugin using git
+# Steps to upgrade Webzash v2.x plugin using git
 
 Step 1. This is the most important step. Make a copy of the app/Plugin/Webzash/Database/webzash.sqlite file somewhere safe outside of the webzash directory.
 
