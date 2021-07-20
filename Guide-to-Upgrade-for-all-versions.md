@@ -4,9 +4,9 @@
 
 Step 1 : This is the most important step. Take a full backup of the website setup and database !
 
-Step 2. This is again an important step. Make a copy of the app/Plugin/Webzash/Database/webzash.sqlite file somewhere safe outside of the webzash directory.
+Step 2. This is again an important step. Make a copy of the _"app/Plugin/Webzash/Database/webzash.sqlite"_ file somewhere safe outside of the webzash directory.
 
-Step 3. This is again an important step. Make a copy of the app/Config/core.php file somewhere safe outside of the webzash directory. It contains the security hash strings.
+Step 3. This is again an important step. Make a copy of the _"app/Config/core.php"_ file somewhere safe outside of the webzash directory. It contains the security hash strings.
 
 Step 4. Delete the previous Webzash setup.
 
