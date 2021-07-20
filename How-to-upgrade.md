@@ -1,3 +1,5 @@
+### WARNING : Take full backup of website and database before starting any upgrade process.
+
 # Steps to upgrade from Webzash v2.x to Webzash v3.0
 
 Step 1 : This is the most important step. Take a full backup of the website setup and database !
