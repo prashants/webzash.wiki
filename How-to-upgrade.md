@@ -44,7 +44,7 @@ Step 4. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken
 
 You are done !
 
-# Steps to update from Webzash v1.x to v2.x
+# Steps to upgrade from Webzash v1.x to v2.x
 
 Step 1 : This is the most important step. Take a full backup of the setup and database !
 
