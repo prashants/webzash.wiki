@@ -16,7 +16,7 @@ Step 6. Open Webzash in browser. It should open the installer page. Select the "
 
 Step 7. Create a new MySQL database (_eg : "wz_setup"_) and in the installer enter the database details along with the **"webzash.sqlite"** file as backed up in Step 2 above and click on "Upgrade".
 
-Step 8. Replace the app/Config/core.php file.
+Step 8. Replace the app/Config/core.php file as backed up in Step 3 above.
 
 You are done !
 
