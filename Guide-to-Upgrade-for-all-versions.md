@@ -16,7 +16,7 @@ Step 6. Open Webzash in browser. It should open the installer page. Select the "
 
 Step 7. Create a new MySQL database (_eg : "wz_setup"_) and in the installer enter the database details along with the **"webzash.sqlite"** file as backed up in Step 2 above and click on "Upgrade".
 
-Step 8. Replace the app/Config/core.php file as backed up in Step 3 above.
+Step 8. Replace the app/Config/core.php file from backed taken in Step 3 above.
 
 You are done !
 
@@ -30,9 +30,11 @@ Step 3. Delete the previous Webzash setup.
 
 Step 4. Download and extract the latest release.
 
-Step 5. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken in step 1.
+Step 5. Replace the app/Plugin/Webzash/Database/webzash.sqlite from backup taken in Step 1 above.
 
-Step 6. Replace the app/Config/core.php from backup taken in step 2.
+Step 6. Replace the app/Config/core.php from backup taken in Step 2 above.
+
+You are done !
 
 # Steps to upgrade Webzash v2.x plugin using git
 
