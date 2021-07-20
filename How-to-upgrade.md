@@ -1,4 +1,4 @@
-# Steps to upgrade from Webzash v2.x to v3.0
+# Steps to upgrade from Webzash v2.x to Webzash v3.0
 
 Step 1 : This is the most important step. Take a full backup of the website setup and database !
 
@@ -16,7 +16,7 @@ Step 7. Create a new MySQL database eg : wz_setup and enter the database details
 
 You are done !
 
-# Step to upgrade Webzash v2.x to Webzash 2.10
+# Step to upgrade from Webzash v2.x to Webzash v2.10
 
 Step 1. This is the most important step. Make a copy of the app/Plugin/Webzash/Database/webzash.sqlite file somewhere safe outside of the webzash directory.
 
