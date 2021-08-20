@@ -26,4 +26,8 @@ In the file app/Plugin/Webzash/Config/config.php uncomment the following line an
 
 Webzash has in-built support for [Mousetrap](https://craig.is/killing/mice) javascript library. You can add custom keyboard shortcuts by editing the "app/Plugin/Webzash/View/Elements/shortcuts.ctp" file.
 
+### Q5. How to install on Nginx
+
+Kindly refer this issue : https://github.com/prashants/webzash/issues/150#issuecomment-901500323
+
 
